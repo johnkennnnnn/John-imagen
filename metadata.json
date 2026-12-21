@@ -1,0 +1,6 @@
+{
+  "name": "AI Gateway Hub",
+  "description": "Multi-tenant white-label AI gateway console with role-isolated usage analytics, bulk channel key management, automated setup verification, and a built-in Gemini AI agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
